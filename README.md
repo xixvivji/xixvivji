@@ -1,55 +1,34 @@
-# 김지원
+# 김지원 · Jiwon Kim
 
-**Backend · Infrastructure · AI Integration**
+**Backend · Infrastructure**
 
-Java와 Spring Boot로 업무 규칙과 데이터 일관성을 구현합니다.  
-AWS 배포와 접근 제어, 컨테이너 운영, AI 서비스 연동까지 경험했습니다.
+Java와 Spring Boot로 백엔드를 개발합니다. 주문·재고처럼 데이터 일관성이 중요한 기능을 구현하고, AWS와 k3s에서 배포와 모니터링을 구성했습니다.
 
-[Portfolio](https://xixvivji.github.io/) · [Email](mailto:kjw3568@naver.com) · [Baekjoon](https://solved.ac/profile/kjw96041938)
+[웹 포트폴리오](https://xixvivji.github.io/) · [이메일](mailto:kjw3568@naver.com) · [Solved.ac](https://solved.ac/profile/kjw96041938)
 
 ## 대표 프로젝트
 
-| 프로젝트 | 주요 구현 | 확인할 내용 |
-| --- | --- | --- |
-| **[SKALA Shop](https://github.com/xixvivji/SKALA-shop-api)** | 주문·재고·포인트를 하나의 트랜잭션으로 처리하고 검색·알림을 Kafka 기반 독립 서비스로 분리 | [동시성·Kafka·부하 테스트](https://github.com/xixvivji/SKALA-shop-api/pull/75) · [모니터링 구성](https://github.com/xixvivji/SKALA-shop-api/pull/69) |
-| **[ALZ’s well](https://github.com/xixvivji/alzs-well)** | AWS 인프라 설계·구축·배포·운영 담당. Private EC2/RDS, SSM, 역할별 권한과 이미지 digest 기반 배포 구성 | [인프라 코드](https://github.com/xixvivji/alzs-well/blob/develop/infra/aws-staging/foundation.yaml) · [배포 검증 기록](https://github.com/xixvivji/alzs-well/blob/develop/docs/RELEASE_V0_1_4.md) |
-| **[RepoInvariant](https://github.com/xixvivji/RepoInvariant)** | 환경변수·Java 버전·요구사항과 테스트 사이의 불일치를 검사하는 Python CLI와 GitHub Action 개발 | [검사 예제](https://github.com/xixvivji/RepoInvariant#see-it-catch-drift) · [PyPI](https://pypi.org/project/repoinvariant/) |
+### [SKALA Shop](https://github.com/xixvivji/SKALA-shop-api)
+주문·재고·포인트를 한 트랜잭션으로 처리하고, 검색과 알림은 Kafka 이벤트로 분리했습니다. 재고 5개에 고객 20명이 동시에 주문하는 시나리오를 통합 테스트로 검증했습니다.  
+[동시성 테스트](https://github.com/xixvivji/SKALA-shop-api/pull/75) · [Prometheus·Grafana 구성](https://github.com/xixvivji/SKALA-shop-api/pull/69)
 
-SKALA Shop은 Fake PG를 사용합니다. ALZ’s well은 합성 데이터로 검증했으며 시연 배포는 2026년 9월 종료했습니다. RepoInvariant는 공개 알파입니다.
+### [ALZ’s well](https://github.com/xixvivji/alzs-well)
+금융생활 변화 확인 서비스의 AWS 인프라를 맡았습니다. CloudFormation으로 사설망을 구성하고, 시연 배포에 필요한 임시 권한을 작업 후 회수하도록 했습니다.  
+[CloudFormation 코드](https://github.com/xixvivji/alzs-well/blob/develop/infra/aws-staging/foundation.yaml) · [합성 데이터 배포 검증](https://github.com/xixvivji/alzs-well/blob/develop/docs/RELEASE_V0_1_4.md)
 
-## 프로젝트에서 다룬 문제
+### [RepoInvariant](https://github.com/xixvivji/RepoInvariant)
+환경변수, Java 버전, 요구사항과 테스트가 파일마다 어긋나는지 확인하는 Python CLI와 GitHub Action입니다. 공개 알파로 배포했습니다.  
+[검사 예제](https://github.com/xixvivji/RepoInvariant#see-it-catch-drift) · [PyPI](https://pypi.org/project/repoinvariant/)
 
-- **데이터 일관성** — 주문·재고·포인트의 트랜잭션 경계, 요청 멱등성, Outbox와 이벤트 중복 처리.
-- **배포와 접근 제어** — CloudFormation, 사설망과 SSM, 배포용 임시 권한 회수, 이미지 고정과 복구 절차.
-- **검증과 자동화** — PostgreSQL 통합 테스트, Prometheus·Grafana, Python 기반 설정·명세 검사.
+## 팀 프로젝트 기여
 
-## Tech Stack
+- **[ARGUS](https://github.com/skala-mini-project-web/mini-project)**에서 FastAPI 분석 Mock과 일시 장애 재시도 시나리오를 구현하고, 팀의 Docker Compose 실행 환경을 구성했습니다. [분석 API PR](https://github.com/skala-mini-project-web/mini-project/pull/5) · [Compose PR](https://github.com/skala-mini-project-web/mini-project/pull/49)
 
-**Backend**
+## 주로 사용하는 기술
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-
-**Database / Cache**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-
-**Infra / DevOps**
-
-![AWS EC2](https://img.shields.io/badge/AWS_EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white)
-![AWS S3](https://img.shields.io/badge/AWS_S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
-
-**AI / Data**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-
+- **백엔드** · Java, Spring Boot, PostgreSQL, Redis, Kafka
+- **인프라** · AWS, CloudFormation, Docker, k3s, GitHub Actions, Prometheus, Grafana
+- **자동화·AI 연동** · Python, FastAPI
 
 <details>
 <summary>GitHub 활동과 알고리즘</summary>
