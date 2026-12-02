@@ -28,6 +28,18 @@ AI 참가자가 자기 역할과 관측 범위 안에서 기억을 검색하고,
 금융생활 변화 확인 서비스의 AWS 인프라를 맡았습니다. CloudFormation으로 사설망을 구성하고, 시연 배포에 필요한 임시 권한을 작업 후 회수하도록 했습니다.  
 [CloudFormation 코드](https://github.com/xixvivji/alzs-well/blob/develop/infra/aws-staging/foundation.yaml) · [합성 데이터 배포 검증](https://github.com/xixvivji/alzs-well/blob/develop/docs/RELEASE_V0_1_4.md)
 
+### 기타 프로젝트
+
+| 프로젝트 | 주요 내용 |
+| --- | --- |
+| [RepoInvariant](https://github.com/xixvivji/RepoInvariant) | 설정·명세·테스트 간 불일치를 검사하는 Python CLI와 GitHub Action |
+| [ARGUS](https://github.com/skala-mini-project-web/mini-project) | 금융 문서 위험 검토 서비스의 FastAPI 분석 Mock과 Docker Compose 구성 |
+| [WeCall](https://github.com/xixvivji/WeCall) | 식품 회수 조건 검토·대상 판정·대응 이력을 연결한 업무용 MVP |
+| [LUMEN / SmartCane](https://github.com/xixvivji/C102_LUMEN_PROJECT) | 시각장애인 보행 지원 앱의 실환경 데이터 검증과 k3s 모니터링 |
+| [MUNG!](https://github.com/xixvivji/mung-shall) | 유기견 추천·매칭 파이프라인과 OpenVidu 미디어 서버 분리 |
+| [Z멋대로](https://github.com/xixvivji/z-invest) | 주식 모의투자 서비스의 KIS 연동, 시세 수집, 매매·알림 구현 |
+| [say.mine](https://github.com/xixvivji/say-mine) | 내 경험을 영어 말하기 연습 카드로 만드는 로컬 AI 학습 도우미 |
+
 ## 기술 스택
 
 - **백엔드** · Java, Spring Boot, PostgreSQL, Redis, Kafka
