@@ -1,10 +1,18 @@
 # 김지원 · Jiwon Kim
 
-**Backend · Infrastructure**
+**백엔드와 배포 환경을 함께 다루는 개발자입니다.**
 
-Java와 Spring Boot로 백엔드를 개발합니다. 주문·재고처럼 데이터 일관성이 중요한 기능을 구현하고, AWS와 k3s에서 배포와 모니터링을 구성했습니다.
+- Java와 Spring Boot로 주문·재고 같은 업무 규칙을 구현하고, 동시 요청에서도 데이터가 일관되게 유지되는지 테스트합니다.
+- 배포 문제가 생기면 애플리케이션 로그부터 프록시와 네트워크 설정까지 확인합니다.
+- 설계에서 내린 결정과 검증한 범위를 코드와 문서에 남깁니다.
 
 [웹 포트폴리오](https://xixvivji.github.io/) · [이메일](mailto:kjw3568@naver.com) · [Solved.ac](https://solved.ac/profile/kjw96041938)
+
+## 교육
+
+- **SK AX SKALA** · 2026.07–2026.12 (수료 예정) · 데이터 분석, 생성형 AI, RAG, 팀 프로젝트
+- **삼성청년SW·AI아카데미 (SSAFY)** · 2025.07–2026.06
+- **전남대학교** · 2018.03–2025.08 · 영어영문학 전공, 소프트웨어공학 부전공
 
 ## 대표 프로젝트
 
@@ -20,11 +28,11 @@ Java와 Spring Boot로 백엔드를 개발합니다. 주문·재고처럼 데이
 환경변수, Java 버전, 요구사항과 테스트가 파일마다 어긋나는지 확인하는 Python CLI와 GitHub Action입니다. 공개 알파로 배포했습니다.  
 [검사 예제](https://github.com/xixvivji/RepoInvariant#see-it-catch-drift) · [PyPI](https://pypi.org/project/repoinvariant/)
 
-## 팀 프로젝트 기여
+### [ARGUS](https://github.com/skala-mini-project-web/mini-project) · 팀 프로젝트
+FastAPI 분석 Mock과 일시 장애 재시도 시나리오를 구현하고, 팀의 Docker Compose 실행 환경을 구성했습니다.  
+[분석 API PR](https://github.com/skala-mini-project-web/mini-project/pull/5) · [Compose PR](https://github.com/skala-mini-project-web/mini-project/pull/49)
 
-- **[ARGUS](https://github.com/skala-mini-project-web/mini-project)**에서 FastAPI 분석 Mock과 일시 장애 재시도 시나리오를 구현하고, 팀의 Docker Compose 실행 환경을 구성했습니다. [분석 API PR](https://github.com/skala-mini-project-web/mini-project/pull/5) · [Compose PR](https://github.com/skala-mini-project-web/mini-project/pull/49)
-
-## 주로 사용하는 기술
+## 기술 스택
 
 - **백엔드** · Java, Spring Boot, PostgreSQL, Redis, Kafka
 - **인프라** · AWS, CloudFormation, Docker, k3s, GitHub Actions, Prometheus, Grafana
