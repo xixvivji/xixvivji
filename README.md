@@ -33,7 +33,7 @@ AI 참가자가 자기 역할과 관측 범위 안에서 기억을 검색하고,
 | 프로젝트 | 주요 내용 |
 | --- | --- |
 | [RepoInvariant](https://github.com/xixvivji/RepoInvariant) | 설정·명세·테스트 간 불일치를 검사하는 Python CLI와 GitHub Action |
-| [ARGUS](https://github.com/skala-mini-project-web/mini-project) | 금융 문서 위험 검토 서비스의 FastAPI 분석 Mock과 Docker Compose 구성 |
+| [ARGUS](https://github.com/xixvivji/ARGUS) | 금융 문서 위험 검토 서비스의 FastAPI 분석 Mock과 Docker Compose 구성 |
 | [WeCall](https://github.com/xixvivji/WeCall) | 식품 회수 조건 검토·대상 판정·대응 이력을 연결한 업무용 MVP |
 | [LUMEN / SmartCane](https://github.com/xixvivji/C102_LUMEN_PROJECT) | 시각장애인 보행 지원 앱의 실환경 데이터 검증과 k3s 모니터링 |
 | [MUNG!](https://github.com/xixvivji/mung-shall) | 유기견 추천·매칭 파이프라인과 OpenVidu 미디어 서버 분리 |
